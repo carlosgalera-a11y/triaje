@@ -1,0 +1,5 @@
+{
+  "name": "TriajeSalud AI",
+  "description": "Sistema de autotriaje digital inteligente con soporte de voz multiidioma basado en el SET.",
+  "requestFramePermissions": ["microphone"]
+}
